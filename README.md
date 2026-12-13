@@ -1,3 +1,5 @@
+![Bannière de Modèle React + Tailwind CSS](docs/banniere.png)
+
 # Modèle React + Tailwind CSS
 
 Un modèle vierge prêt à être utilisé pour développer des applications React avec Tailwind CSS.
